@@ -2,7 +2,7 @@
   "items": [
     {
       "title": "Wellness and Preventive Care",
-      "desc": "We provide routine veterinary care for pets such as vaccination for preventable diseases, deworming for gastrointestinal parasites. Nutritional requirement of pets vary with breed, age and medical condition of dog or cat, for detailed information, please consult with our veterinarians."
+      "desc": "We provide routine veterinary care for pets such as vaccination for preventable diseases, deworming for gastrointestinal parasites. Nutritional requirement of pets vary with breed, age and medical condition of dog or cat, for detailed information, please consult with our veterinarians. In Red Deer, our wellness care includes puppy and kitten visits, dog and cat vaccinations, parasite prevention, microchipping, and ongoing preventive care planning."
     },
     {
       "title": "Health or Clinical Examination",
@@ -14,23 +14,23 @@
     },
     {
       "title": "Vaccinations",
-      "desc": "Vaccines are given at annual appointments. Canine vaccines include:- Rabies vaccine, DA2PP (Distemper, Parvovirus, Adenovirus (Hepatitis) and Parainfluenza vaccine, Bordetella (Kennel Cough) vaccine, Leptosporosis and Lyme disease vaccine. Feline vaccines include:- Rabies vaccine, FVRCP (Panleukopenia or feline distemper, rhinotracheitis and calicivirus) vaccine and Leukemia vaccine."
+      "desc": "Vaccines are given at annual appointments. Canine vaccines include:- Rabies vaccine, DA2PP (Distemper, Parvovirus, Adenovirus (Hepatitis) and Parainfluenza vaccine, Bordetella (Kennel Cough) vaccine, Leptosporosis and Lyme disease vaccine. Feline vaccines include:- Rabies vaccine, FVRCP (Panleukopenia or feline distemper, rhinotracheitis and calicivirus) vaccine and Leukemia vaccine. We provide dog vaccinations, cat vaccinations, and puppy and kitten vaccination plans in Red Deer, Alberta, tailored to your pet’s age, lifestyle, and health."
     },
     {
       "title": "Spay and Neuter",
-      "desc": "Dogs and cats should be sterilized to avoid unwanted pregnancies and some abnormal behaviors. In addition to unwanted pregnancies, Spaying females reduces or eliminate several uterine conditions (Pyometra, Metritis and Ovarian cysts) and Mammary gland tumors. Neutering males reduces Prostitis, Paraphimosis and some abnormal behaviors. Ideal age for spay and neuter for dogs and cats is 6 months."
+      "desc": "Dogs and cats should be sterilized to avoid unwanted pregnancies and some abnormal behaviors. In addition to unwanted pregnancies, Spaying females reduces or eliminate several uterine conditions (Pyometra, Metritis and Ovarian cysts) and Mammary gland tumors. Neutering males reduces Prostitis, Paraphimosis and some abnormal behaviors. Ideal age for spay and neuter for dogs and cats is 6 months. Taylor Veterinary Clinic offers dog and cat spay and neuter surgery in Red Deer, Alberta. Call 403-343-0888 to discuss timing for your puppy, kitten, dog, or cat."
     },
     {
       "title": "Dentistry",
-      "desc": "Dogs and cats needs regular dental care to remove tartar and plaque to prevent pets loosing their teeth and remove bad breath. During routine visit at our hospital our veterinarians advise about routine dental hygiene of pets."
+      "desc": "Dogs and cats needs regular dental care to remove tartar and plaque to prevent pets loosing their teeth and remove bad breath. During routine visit at our hospital our veterinarians advise about routine dental hygiene of pets. Our Red Deer veterinary dentistry includes dental cleaning for dogs and cats to help prevent pain, infection, and tooth loss."
     },
     {
-      "title": "Radiology",
-      "desc": "We are very happy to introduce state of art digital radiology machine at out Hospital, this equipment is used to diagnose and visualize within the animal body."
+      "title": "Radiology and X-Rays",
+      "desc": "We are very happy to introduce state of art digital radiology machine at out Hospital, this equipment is used to diagnose and visualize within the animal body. Digital veterinary radiology and x-rays in Red Deer help our veterinarians diagnose injuries and illness in dogs and cats."
     },
     {
-      "title": "Diagnostics and Treatments",
-      "desc": "We provide comprehensive diagnostics blood work, urine analysis, fecal analysis and much more to diagnose different medical conditions and treatments are provided accordingly."
+      "title": "Diagnostics, Blood Work and Treatments",
+      "desc": "We provide comprehensive diagnostics blood work, urine analysis, fecal analysis and much more to diagnose different medical conditions and treatments are provided accordingly. Veterinary diagnostics in Red Deer, including blood work for dogs and cats, help guide timely treatment."
     },
     {
       "title": "Grooming, Day Boarding",
@@ -39,8 +39,16 @@
     {
       "title": "Online Store",
       "desc": "Our online store is live at https://taylorvetclinic.clientvantage.ca/. Clients can now browse through thousands of pet products and order from the comfort of your own home. Products can be picked up here at the clinic or shipped directly to you. Food, supplements, treats, toys and accessories can all be ordered online. Also, a HUGE selection of large animal (equine) and exotics (Rabbits, hamsters, reptiles, and birds!) Available to you at the click of a button! If you've been in lately and haven't seen what you're looking for, we bet you can find it on here! Give us a call if you have any question regarding this helpful new tool!"
+    },
+    {
+      "title": "Surgery and Orthopedic Surgery (TPLO/ACL, Fracture Repair)",
+      "desc": "Taylor Veterinary Clinic in Red Deer, Alberta offers veterinary surgery for dogs and cats, including orthopedic surgery such as TPLO/ACL procedures and fracture repair, as well as foreign-body surgery, enterotomy, gastrotomy, and cystotomy. Dr. Nain has 24 years of experience as a DVM, an MVet Science degree and a PhD, multiple orthopedic courses, and a special interest in orthopedic surgery. Dr. Nain’s hours are limited, so call 403-343-0888 to confirm availability. For urgent or veterinary emergency care concerns during regular hours (Monday–Friday 8 a.m.–8 p.m., Saturday 9 a.m.–5 p.m.), call the clinic; we are not a 24-hour emergency hospital."
+    },
+    {
+      "title": "Pharmacy, Microchipping, Urgent and Veterinary Emergency Care",
+      "desc": "Taylor Veterinary Clinic provides pharmacy services and microchipping for dogs and cats in Red Deer, Alberta. If your pet needs urgent care or you are seeking veterinary emergency care, call 403-343-0888 during regular hours: Monday–Friday 8 a.m.–8 p.m., Saturday 9 a.m.–5 p.m., Sunday closed. We are not open 24 hours and are not a 24-hour emergency hospital. Visit us at Unit 1C, 6315 Horn St, Red Deer, AB T4N 6H5."
     }
   ],
-  "title": "Services",
-  "intro": "At Taylor Veterinary Clinic, all of your pet’s needs from routine pet annual vaccinations, neuter and spays to major surgeries can be taken care by our Veterinarians."
+  "title": "Veterinary Services in Red Deer, Alberta",
+  "intro": "Taylor Veterinary Clinic is a veterinarian in Red Deer, Alberta, located at Unit 1C, 6315 Horn St, Red Deer, AB T4N 6H5. Call 403-343-0888. Hours: Monday–Friday 8 a.m.–8 p.m., Saturday 9 a.m.–5 p.m., Sunday closed. For urgent concerns during regular hours, please call the clinic; we are not a 24-hour emergency hospital. Our dog and cat services include wellness and preventive care, puppy and kitten care, vaccinations, spay and neuter surgery, dental cleaning and dentistry, radiology (x-rays), diagnostics and blood work, microchipping, pharmacy services, and surgery, including orthopedic surgery such as TPLO/ACL procedures and fracture repair, as well as foreign-body surgery, enterotomy, gastrotomy, and cystotomy. Dr. Nain brings 24 years of experience as a DVM, with an MVet Science degree and a PhD, multiple orthopedic courses, and a special interest in orthopedic surgery; Dr. Nain’s hours are limited, so please call to confirm availability. At Taylor Veterinary Clinic, all of your pet’s needs — from routine annual vaccinations and spay/neuter to advanced dentistry and surgery — are cared for in one place. Urgent and veterinary emergency care: if your dog or cat needs urgent care, call 403-343-0888 during our regular hours — Monday–Friday 8 a.m.–8 p.m. and Saturday 9 a.m.–5 p.m. Taylor Veterinary Clinic is not open 24 hours and is not a 24-hour emergency hospital; Sunday we are closed."
 }
